@@ -1,4 +1,4 @@
-### [AmpyWrapper](AmpyWrapper.md 'AmpyWrapper')
+### [AmpyWrapper](AmpyWrapper 'AmpyWrapper')
 
 ## ResetMode Enum
 

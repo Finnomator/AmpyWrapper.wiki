@@ -1,4 +1,4 @@
-### [AmpyWrapper](AmpyWrapper.md 'AmpyWrapper').[Ampy](AmpyWrapper.Ampy.md 'AmpyWrapper.Ampy')
+### [AmpyWrapper](AmpyWrapper 'AmpyWrapper').[Ampy](AmpyWrapper.Ampy 'AmpyWrapper.Ampy')
 
 ## Ampy.Reset(ResetMode) Method
 
@@ -11,7 +11,7 @@ public System.Threading.Tasks.Task Reset(AmpyWrapper.ResetMode resetMode=AmpyWra
 
 <a name='AmpyWrapper.Ampy.Reset(AmpyWrapper.ResetMode).resetMode'></a>
 
-`resetMode` [ResetMode](AmpyWrapper.ResetMode.md 'AmpyWrapper.ResetMode')
+`resetMode` [ResetMode](AmpyWrapper.ResetMode 'AmpyWrapper.ResetMode')
 
 The reset mode.
 

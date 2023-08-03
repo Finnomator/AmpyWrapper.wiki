@@ -1,4 +1,4 @@
-### [AmpyWrapper](AmpyWrapper.md 'AmpyWrapper').[Ampy](AmpyWrapper.Ampy.md 'AmpyWrapper.Ampy')
+### [AmpyWrapper](AmpyWrapper 'AmpyWrapper').[Ampy](AmpyWrapper.Ampy 'AmpyWrapper.Ampy')
 
 ## Ampy.Upload(string, string) Method
 

@@ -2,8 +2,8 @@
 
 | Classes | |
 | :--- | :--- |
-| [Ampy](AmpyWrapper.Ampy.md 'AmpyWrapper.Ampy') | |
+| [Ampy](AmpyWrapper.Ampy 'AmpyWrapper.Ampy') | |
 
 | Enums | |
 | :--- | :--- |
-| [ResetMode](AmpyWrapper.ResetMode.md 'AmpyWrapper.ResetMode') | |
+| [ResetMode](AmpyWrapper.ResetMode 'AmpyWrapper.ResetMode') | |
